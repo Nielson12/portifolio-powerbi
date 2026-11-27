@@ -5,6 +5,9 @@
 - [Painel de RH](Painel-RH/)
 - [Painel Hospitalar](Painel-Hospitalar/)
 - [Painel de Marketing](Painel-Marketing/)
+- [Painel Executivo de Vendas e Operações](Painel%20Executivo%20de%20Vendas%20e%20Operações/)
+  
+
 
 ## Tecnologias Utilizadas
 - Power BI (DAX, Power Query)
