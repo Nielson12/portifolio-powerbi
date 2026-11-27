@@ -5,7 +5,7 @@
 - [Painel de RH](Painel-RH/)
 - [Painel Hospitalar](Painel-Hospitalar/)
 - [Painel de Marketing](Painel-Marketing/)
-- [Painel Executivo de Vendas e Operações](Painel-Executivo-Vendas-e-Opera%C3%A7oes/)
+- [Painel Executivo de Vendas e Operações](Painel%20Executivo%20de%20Vendas%20e%20Opera%C3%A7%C3%B5es/)
   
   
 
