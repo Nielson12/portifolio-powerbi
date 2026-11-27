@@ -4,8 +4,9 @@
 - [Painel Logístico](Painel-Logístico/)
 - [Painel de RH](Painel-RH/)
 - [Painel Hospitalar](Painel-Hospitalar/)
-- [Painel de Marketing](Painel-Marketing/)
-- [Painel Executivo de Vendas e Operações](Painel%20Executivo%20de%20Vendas%20e%20Operações/)
+- [Painel de Marketing](Painel-Marketing/)-
+- [Painel Executivo de Vendas e Operações]-(tree/main/Painel%20Executivo%20de%20Vendas%20e%20Opera%C3%A7%C3%B5es/)
+  
   
 
 
