@@ -8,6 +8,7 @@
 
 ## Tecnologias Utilizadas
 - Power BI (DAX, Power Query)
+- SQL
 - Excel
 - GitHub (Controle de Versão)
 
